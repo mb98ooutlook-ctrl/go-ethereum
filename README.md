@@ -1,5 +1,14 @@
 ## Go Ethereum
+Morinyo1907/t-ranfer-10.000.000-USD] Jekyll sitesini Pages'e dağıtma iş akışı çalıştırıldı
 
+Jekyll sitesini Pages'e dağıtma: Bazı işlemler başarısız oldu.
+İş akışının çalışmasını görüntüle
+Durum	İş	Açıklamalar
+inşa etmek	
+Jekyll sitesini Pages'e dağıt / oluştur
+55 saniyede başarısız oldu
+
+Jekyll sitesini Pages'e dağıtmak/oluşturmak için açıklamalar 
 Golang execution layer implementation of the Ethereum protocol.
 
 [![API Reference](
